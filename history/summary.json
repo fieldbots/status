@@ -4,11 +4,11 @@
     "url": "https://biggestfleet.com",
     "icon": "https://icons.duckduckgo.com/ip3/biggestfleet.com.ico",
     "slug": "biggest-fleet-website",
-    "status": "up",
+    "status": "down",
     "uptime": "95.11%",
-    "uptimeDay": "76.50%",
-    "uptimeWeek": "63.37%",
-    "uptimeMonth": "91.07%",
+    "uptimeDay": "88.91%",
+    "uptimeWeek": "63.32%",
+    "uptimeMonth": "91.06%",
     "uptimeYear": "95.11%",
     "time": 1036,
     "timeDay": 941,
@@ -67,7 +67,8 @@
       "2026-12-05": 372,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
-      "2026-12-02": 441
+      "2026-12-02": 441,
+      "2026-12-06": 5
     }
   },
   {
@@ -94,18 +95,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/identity.fieldbots.com.ico",
     "slug": "field-bots-iam",
     "status": "down",
-    "uptime": "16.90%",
+    "uptime": "16.86%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "16.90%",
+    "uptimeYear": "16.86%",
     "time": 465,
     "timeDay": 467,
     "timeWeek": 435,
     "timeMonth": 458,
     "timeYear": 465,
     "dailyMinutesDown": {
-      "2026-12-06": 32,
+      "2026-12-06": 216,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
@@ -157,10 +158,10 @@
     "url": "https://fieldbots.com",
     "icon": "https://icons.duckduckgo.com/ip3/fieldbots.com.ico",
     "slug": "field-bots-website",
-    "status": "up",
+    "status": "down",
     "uptime": "97.36%",
-    "uptimeDay": "77.15%",
-    "uptimeWeek": "63.52%",
+    "uptimeDay": "89.92%",
+    "uptimeWeek": "63.51%",
     "uptimeMonth": "91.45%",
     "uptimeYear": "97.36%",
     "time": 917,
@@ -217,7 +218,8 @@
       "2026-12-05": 362,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
-      "2026-12-02": 436
+      "2026-12-02": 436,
+      "2026-12-06": 0
     }
   },
   {
