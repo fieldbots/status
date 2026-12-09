@@ -4,15 +4,15 @@
     "url": "https://biggestfleet.com",
     "icon": "https://icons.duckduckgo.com/ip3/biggestfleet.com.ico",
     "slug": "biggest-fleet-website",
-    "status": "down",
+    "status": "up",
     "uptime": "95.24%",
-    "uptimeDay": "99.64%",
-    "uptimeWeek": "63.75%",
+    "uptimeDay": "99.60%",
+    "uptimeWeek": "63.76%",
     "uptimeMonth": "91.01%",
     "uptimeYear": "95.24%",
     "time": 1030,
-    "timeDay": 698,
-    "timeWeek": 843,
+    "timeDay": 915,
+    "timeWeek": 862,
     "timeMonth": 1072,
     "timeYear": 1030,
     "dailyMinutesDown": {
@@ -70,7 +70,7 @@
       "2026-12-02": 441,
       "2026-12-06": 12,
       "2026-12-07": 15,
-      "2026-12-09": 5
+      "2026-12-09": 6
     }
   },
   {
@@ -108,7 +108,7 @@
     "timeMonth": 453,
     "timeYear": 464,
     "dailyMinutesDown": {
-      "2026-12-09": 1068,
+      "2026-12-09": 1069,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -163,16 +163,16 @@
     "url": "https://fieldbots.com",
     "icon": "https://icons.duckduckgo.com/ip3/fieldbots.com.ico",
     "slug": "field-bots-website",
-    "status": "down",
+    "status": "up",
     "uptime": "97.43%",
-    "uptimeDay": "99.98%",
+    "uptimeDay": "99.93%",
     "uptimeWeek": "64.09%",
-    "uptimeMonth": "91.44%",
+    "uptimeMonth": "91.43%",
     "uptimeYear": "97.43%",
     "time": 915,
-    "timeDay": 695,
-    "timeWeek": 853,
-    "timeMonth": 1008,
+    "timeDay": 889,
+    "timeWeek": 868,
+    "timeMonth": 1010,
     "timeYear": 915,
     "dailyMinutesDown": {
       "2026-08-10": 0,
@@ -226,7 +226,7 @@
       "2026-12-02": 436,
       "2026-12-06": 2,
       "2026-12-07": 5,
-      "2026-12-09": 0
+      "2026-12-09": 1
     }
   },
   {
