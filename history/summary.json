@@ -110,7 +110,7 @@
     "timeMonth": 444,
     "timeYear": 459,
     "dailyMinutesDown": {
-      "2026-12-17": 667,
+      "2026-12-17": 676,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
@@ -246,21 +246,21 @@
     "url": "https://eu.rest.weltmodell.ai",
     "icon": "https://icons.duckduckgo.com/ip3/eu.rest.weltmodell.ai.ico",
     "slug": "weltmodell",
-    "status": "down",
-    "uptime": "99.95%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.91%",
-    "uptimeYear": "99.95%",
-    "time": 928,
-    "timeDay": 539,
-    "timeWeek": 476,
-    "timeMonth": 487,
-    "timeYear": 928,
+    "status": "up",
+    "uptime": "99.94%",
+    "uptimeDay": "99.40%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.90%",
+    "uptimeYear": "99.94%",
+    "time": 925,
+    "timeDay": 598,
+    "timeWeek": 503,
+    "timeMonth": 494,
+    "timeYear": 925,
     "dailyMinutesDown": {
       "2026-10-31": 5,
       "2026-12-02": 37,
-      "2026-12-17": 0
+      "2026-12-17": 9
     }
   }
 ]
