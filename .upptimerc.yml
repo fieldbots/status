@@ -14,7 +14,9 @@ sites:
   - name: FieldBots Fleet Management
     url: https://app.fieldbots.com
   - name: FieldBots IAM
-    url: https://identity.fieldbots.com/auth/realms/pass/protocol/openid-connect/auth?client_id=fieldbots.portal
+    # OIDC discovery endpoint of the portal realm — true health signal for the IAM.
+    # (The interactive login URL returns 400 on a bare GET, so it can't be probed.)
+    url: https://identity.fieldbots.com/auth/realms/pass/.well-known/openid-configuration
   - name: FieldBots Website
     url: https://fieldbots.com
   - name: Weltmodell
