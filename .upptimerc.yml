@@ -14,7 +14,7 @@ sites:
   - name: FieldBots Fleet Management
     url: https://app.fieldbots.com
   - name: FieldBots IAM
-    url: https://identity.fieldbots.com/auth/realms/master
+    url: https://identity.fieldbots.com/auth/realms/pass/protocol/openid-connect/auth?client_id=fieldbots.portal
   - name: FieldBots Website
     url: https://fieldbots.com
   - name: Weltmodell
