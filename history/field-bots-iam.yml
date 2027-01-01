@@ -1,7 +1,7 @@
 url: https://identity.fieldbots.com/auth/realms/pass/.well-known/openid-configuration
 status: up
 code: 200
-responseTime: 345
-lastUpdated: 2026-12-31T23:07:10.083Z
+responseTime: 329
+lastUpdated: 2027-01-01T23:07:03.716Z
 startTime: 2026-10-14T20:45:32.792Z
 generator: Upptime <https://github.com/upptime/upptime>
